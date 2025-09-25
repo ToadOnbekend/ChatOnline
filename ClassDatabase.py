@@ -6,7 +6,7 @@ from datetime import datetime
 import pprint
 pp = pprint.PrettyPrinter(indent=4)
 
-
+#
 class DatabaseManger:
     def __init__(self, database:str):
         # sqlite:///Databases/ChatMSG.db
